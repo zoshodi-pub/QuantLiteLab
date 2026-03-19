@@ -1,0 +1,6 @@
+{
+  "ops_project_output_format": "json",
+  "ops_project_store": false,
+  "ops_project_db_path": "quantlite_results.db",
+  "ops_project_pretty": true
+}

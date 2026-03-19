@@ -1,0 +1,46 @@
+[project]
+name = "quantlitelab"
+version = "0.1.0"
+description = "A functional, strongly-typed CLI tool for portfolio risk metric analysis"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+authors = [
+    { name = "zoshodi-pub", email = "zoshodi_pub@protonmail.com" },
+]
+
+dependencies = [
+    "pydantic>=2.10,<3",
+    "returns>=0.23,<1",
+    "sqlmodel>=0.0.22,<1",
+    "typer>=0.15,<1",
+    "pandas>=2.2,<3",
+]
+
+[project.scripts]
+quantlite = "Types.IO.IOComposePhase.default:app"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0,<9",
+    "pytest-cov>=6.0,<7",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["Types", "CoTypes"]
+
+[tool.pytest.ini_options]
+testpaths = ["CoTypes"]
+python_files = ["default.py"]
+python_classes = [""]
+python_functions = ["test_*"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0,<9",
+    "pytest-cov>=6.0,<7",
+]

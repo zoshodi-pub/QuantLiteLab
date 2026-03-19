@@ -1,0 +1,6 @@
+{
+  "q_transform_rolling_window": 20,
+  "q_transform_fill_method": "zero",
+  "q_transform_annualize": true,
+  "q_transform_trading_days": 252
+}

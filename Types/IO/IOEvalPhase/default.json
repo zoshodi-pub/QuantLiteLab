@@ -1,0 +1,6 @@
+{
+  "q_eval_weight_tolerance": 1e-6,
+  "q_eval_max_weight_sum": 1.0,
+  "q_eval_allow_negative_weights": false,
+  "q_eval_min_observations": 10
+}

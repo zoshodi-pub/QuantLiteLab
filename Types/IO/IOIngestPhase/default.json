@@ -1,0 +1,5 @@
+{
+  "q_ingest_date_column": "date",
+  "q_ingest_delimiter": ",",
+  "q_ingest_date_format": "%Y-%m-%d"
+}

@@ -1,0 +1,36 @@
+{
+  "ops_compose_discovery": {
+    "q_discovery_csv_path": "data/sample_portfolio.csv",
+    "q_discovery_delimiter": ",",
+    "q_discovery_date_column": "date"
+  },
+  "ops_compose_ingest": {
+    "q_ingest_date_column": "date",
+    "q_ingest_delimiter": ",",
+    "q_ingest_date_format": "%Y-%m-%d"
+  },
+  "ops_compose_transform": {
+    "q_transform_rolling_window": 20,
+    "q_transform_fill_method": "zero",
+    "q_transform_annualize": true,
+    "q_transform_trading_days": 252
+  },
+  "ops_compose_solve": {
+    "q_solve_weights": [],
+    "q_solve_risk_free_rate": 0.04,
+    "q_solve_trading_days": 252,
+    "q_solve_metrics": ["variance", "sharpe", "max_drawdown", "mean_return", "volatility", "covariance"]
+  },
+  "ops_compose_eval": {
+    "q_eval_weight_tolerance": 1e-6,
+    "q_eval_max_weight_sum": 1.0,
+    "q_eval_allow_negative_weights": false,
+    "q_eval_min_observations": 10
+  },
+  "ops_compose_project": {
+    "ops_project_output_format": "json",
+    "ops_project_store": false,
+    "ops_project_db_path": "quantlite_results.db",
+    "ops_project_pretty": true
+  }
+}

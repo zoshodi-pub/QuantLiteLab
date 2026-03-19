@@ -1,0 +1,6 @@
+{
+  "q_solve_weights": [],
+  "q_solve_risk_free_rate": 0.04,
+  "q_solve_trading_days": 252,
+  "q_solve_metrics": ["variance", "sharpe", "max_drawdown", "mean_return", "volatility", "covariance"]
+}

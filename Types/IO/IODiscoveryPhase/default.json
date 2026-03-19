@@ -1,0 +1,5 @@
+{
+  "q_discovery_csv_path": "data/sample_portfolio.csv",
+  "q_discovery_delimiter": ",",
+  "q_discovery_date_column": "date"
+}
