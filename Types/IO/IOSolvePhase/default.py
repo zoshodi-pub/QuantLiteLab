@@ -126,9 +126,9 @@ def run_solve(
     hom: SolveHom,
     transform: TransformOutput,
 ) -> Result[tuple[SolveOutput, SolveMeta], str]:
-    """Execute Phase 4: Solve.
+    """Execute the Solve phase.
 
-    Profunctor arrow: SolveHom x TransformOutput -> (SolveOutput, SolveMeta)
+    (SolveHom, TransformOutput) -> (SolveOutput, SolveMeta)
     """
     start = time.monotonic()
 

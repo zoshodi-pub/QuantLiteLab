@@ -1,7 +1,6 @@
-"""CoTypes/CoIO/CoIOEvalPhase/default.py -- Phase 5 Observer
+"""CoTypes/CoIO/CoIOEvalPhase/default.py -- Tests for the Eval phase
 
-Coalgebraic observation of the Eval executor.
-Comprehensive edge case testing for validation checks.
+Tests for the Eval executor: weight validation, NaN detection, edge cases.
 """
 
 from returns.result import Success

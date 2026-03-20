@@ -1,7 +1,6 @@
 """Types/Hom/Discovery/default.py -- DiscoveryHom
 
-Profunctor domain for Phase 1: Discovery.
-Morphism input specification for CSV validation and schema sniffing.
+Input specification for the Discovery phase: CSV validation and schema sniffing.
 """
 
 from pydantic import BaseModel, ConfigDict, Field

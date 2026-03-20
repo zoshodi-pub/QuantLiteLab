@@ -1,7 +1,6 @@
 """Types/Hom/Project/default.py -- ProjectHom
 
-Profunctor domain for Phase 6: Project.
-Morphism input specification for output formatting and optional persistence.
+Input specification for the Project phase: output formatting and optional persistence.
 """
 
 from pydantic import BaseModel, ConfigDict, Field

@@ -34,7 +34,7 @@ app = typer.Typer(
 
 
 def _run_pipeline(hom: ComposeHom) -> None:
-    """Execute the full 7-phase pipeline. Functional composition of profunctors."""
+    """Execute the full 7-phase pipeline. Functional composition of all phase steps."""
     identity = PortfolioIdentity.create()
 
     # Phase 1: Discovery

@@ -1,11 +1,6 @@
-# -- Dependent (.gitignore parameterizes what git observes) --
-
-# Lab docs (private methodology -- only README.md is public)
-AGENTS.md
-CHECKLIST.md
-TRACKER.md
-DICTIONARY.md
-TEMPLATE.md
+# Markdown (only README.md is public)
+*.md
+!README.md
 
 # Python
 __pycache__/
@@ -24,13 +19,21 @@ build/
 result
 result-*
 
-# SQLite (optional persistence)
+# SQLite
 *.db
 *.sqlite
 *.sqlite3
 
-# Local override (Dependent, site-specific fiber)
+# Local config overrides
 local.json
+
+# Secrets / credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.*
 
 # IDE
 .idea/
@@ -42,7 +45,3 @@ local.json
 # OS
 .DS_Store
 Thumbs.db
-
-# Environment
-.env
-.env.*

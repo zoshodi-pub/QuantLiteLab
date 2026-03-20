@@ -1,4 +1,4 @@
-"""CoTypes/CoProduct/Discovery/default.py -- Observation result for Discovery"""
+"""CoTypes/CoProduct/Discovery/default.py -- Tests for Discovery output types"""
 
 from Types.Product.Discovery.Output.default import DiscoveryOutput
 from Types.Product.Discovery.Meta.default import DiscoveryMeta

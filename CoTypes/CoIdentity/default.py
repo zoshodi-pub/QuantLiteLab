@@ -1,6 +1,6 @@
-"""CoTypes/CoIdentity/default.py -- CoStratum 1: Introspection Witnesses
+"""CoTypes/CoIdentity/default.py -- Tests for Identity types
 
-Observation of terminal objects: are they present? valid? correctly defaulted?
+Validates defaults, immutability, and serialization roundtrip.
 """
 
 from Types.Identity.default import PortfolioIdentity

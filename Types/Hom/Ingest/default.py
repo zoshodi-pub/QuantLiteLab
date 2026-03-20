@@ -1,7 +1,6 @@
 """Types/Hom/Ingest/default.py -- IngestHom
 
-Profunctor domain for Phase 2: Ingest.
-Morphism input specification for CSV parsing into typed records.
+Input specification for the Ingest phase: CSV parsing into typed records.
 """
 
 from pydantic import BaseModel, ConfigDict, Field

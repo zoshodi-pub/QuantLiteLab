@@ -95,9 +95,9 @@ def run_project(
     eval_result: EvalOutput,
     session_id: str,
 ) -> Result[tuple[ProjectOutput, ProjectMeta], str]:
-    """Execute Phase 6: Project.
+    """Execute the Project phase.
 
-    Profunctor arrow: ProjectHom x SolveOutput x EvalOutput -> (ProjectOutput, ProjectMeta)
+    (ProjectHom, SolveOutput, EvalOutput, session_id) -> (ProjectOutput, ProjectMeta)
     """
     start = time.monotonic()
 

@@ -1,6 +1,6 @@
-"""CoTypes/CoIO/CoIOComposePhase/default.py -- Phase 7 Observer (Integration)
+"""CoTypes/CoIO/CoIOComposePhase/default.py -- Integration tests
 
-Full pipeline integration tests.
+Full pipeline integration tests via the typer CLI.
 """
 
 from typer.testing import CliRunner

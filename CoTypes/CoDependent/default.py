@@ -1,6 +1,6 @@
-"""CoTypes/CoDependent/default.py -- CoStratum 3: Schema Conformance Validators
+"""CoTypes/CoDependent/default.py -- Tests for parameterized types
 
-Validates that Dependent types conform to their schema constraints.
+Validates that Dependent types conform to their bounds and constraints.
 """
 
 import pytest

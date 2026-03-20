@@ -1,7 +1,7 @@
-"""Types/Identity/default.py -- Stratum 1: Terminal Objects (BEC)
+"""Types/Identity/default.py -- Identity types
 
-Terminal objects with one canonical inhabitant. Zero degrees of freedom.
-All fields have defaults. Frozen (immutable).
+Canonical, frozen data with exactly one default form per field.
+All fields have defaults. Immutable.
 """
 
 from datetime import datetime, timezone
@@ -11,10 +11,10 @@ from pydantic import BaseModel, ConfigDict
 
 
 class PortfolioIdentity(BaseModel):
-    """Terminal object: one canonical form per analysis session.
+    """Unique identity for a single analysis session.
 
-    Every phase references this identity. The session_id is the unique
-    witness binding all phase artifacts to a single pipeline run.
+    Every phase references this identity. The session_id binds
+    all phase outputs to one pipeline run.
     """
 
     model_config = ConfigDict(frozen=True)

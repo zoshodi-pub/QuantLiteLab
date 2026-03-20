@@ -1,6 +1,6 @@
-"""CoTypes/CoIO/CoIODiscoveryPhase/default.py -- Phase 1 Observer
+"""CoTypes/CoIO/CoIODiscoveryPhase/default.py -- Tests for the Discovery phase
 
-Coalgebraic observation of the Discovery executor.
+Tests for the Discovery executor: file validation, schema sniffing, edge cases.
 """
 
 import os

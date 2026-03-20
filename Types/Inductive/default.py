@@ -1,7 +1,6 @@
-"""Types/Inductive/default.py -- Stratum 2: ADT / Sum Types (Crystalline)
+"""Types/Inductive/default.py -- Enumeration types
 
-Finite zero-argument constructors. Every string-that-is-an-enum lives here.
-Discrete, exhaustible, decidable equality.
+Finite enumerations for all categorical values in the system.
 """
 
 from enum import StrEnum

@@ -1,4 +1,4 @@
-"""CoTypes/CoIO/CoIOProjectPhase/default.py -- Phase 6 Observer"""
+"""CoTypes/CoIO/CoIOProjectPhase/default.py -- Tests for the Project phase"""
 
 import json
 

@@ -127,9 +127,9 @@ def run_eval(
     solve: SolveOutput,
     observation_count: int,
 ) -> Result[tuple[EvalOutput, EvalMeta], str]:
-    """Execute Phase 5: Eval.
+    """Execute the Eval phase.
 
-    Profunctor arrow: EvalHom x SolveOutput -> (EvalOutput, EvalMeta)
+    (EvalHom, SolveOutput, observation_count) -> (EvalOutput, EvalMeta)
     """
     start = time.monotonic()
 

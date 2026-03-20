@@ -1,11 +1,10 @@
-"""Types/Monad/default.py -- Stratum 6: Effect Types (Plasma)
+"""Types/Monad/default.py -- Effect types
 
-7 orthogonal monads spanning the complete effect space.
-Each monad captures an independent dimension of what an IO function DID
-beyond its pure return value.
+Structured side-effect payloads (errors, traces, metrics, alarms, etc.).
+Each type captures one independent dimension of what a pipeline phase
+did beyond its pure return value.
 
-In Python, we use dry-python/returns for monadic composition and
-Pydantic models for the effect payloads.
+Uses dry-python/returns for monadic composition and Pydantic for payloads.
 """
 
 from pydantic import BaseModel, ConfigDict

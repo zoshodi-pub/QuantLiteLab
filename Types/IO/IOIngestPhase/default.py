@@ -50,9 +50,9 @@ def run_ingest(
     discovery: DiscoveryOutput,
     csv_path: str,
 ) -> Result[tuple[IngestOutput, IngestMeta], str]:
-    """Execute Phase 2: Ingest.
+    """Execute the Ingest phase.
 
-    Profunctor arrow: IngestHom x DiscoveryOutput -> (IngestOutput, IngestMeta)
+    (IngestHom, DiscoveryOutput, csv_path) -> (IngestOutput, IngestMeta)
     """
     start = time.monotonic()
 

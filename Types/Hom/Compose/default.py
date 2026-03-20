@@ -1,7 +1,6 @@
 """Types/Hom/Compose/default.py -- ComposeHom
 
-Profunctor domain for Phase 7: Compose.
-Top-level morphism composing all sub-phase Homs.
+Input specification for the Compose phase: top-level pipeline configuration.
 """
 
 from pydantic import BaseModel, ConfigDict, Field

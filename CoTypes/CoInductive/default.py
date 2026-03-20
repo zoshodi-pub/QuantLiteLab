@@ -1,7 +1,6 @@
-"""CoTypes/CoInductive/default.py -- CoStratum 2: Elimination Forms
+"""CoTypes/CoInductive/default.py -- Tests for Inductive enumerations
 
-Validators and parsers for Inductive ADTs.
-Every constructor is exhaustively tested for roundtrip closure.
+Validates exhaustiveness and string roundtrip for all enum types.
 """
 
 from Types.Inductive.default import (

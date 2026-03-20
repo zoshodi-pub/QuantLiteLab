@@ -1,4 +1,4 @@
-"""CoTypes/CoIO/CoIOIngestPhase/default.py -- Phase 2 Observer"""
+"""CoTypes/CoIO/CoIOIngestPhase/default.py -- Tests for the Ingest phase"""
 
 import os
 import tempfile

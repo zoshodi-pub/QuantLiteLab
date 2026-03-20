@@ -1,7 +1,6 @@
 """Types/Hom/Solve/default.py -- SolveHom
 
-Profunctor domain for Phase 4: Solve.
-Morphism input specification for risk metric computation.
+Input specification for the Solve phase: risk metric computation.
 """
 
 from pydantic import BaseModel, ConfigDict, Field

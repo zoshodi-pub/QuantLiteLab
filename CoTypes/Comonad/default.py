@@ -1,6 +1,6 @@
-"""CoTypes/Comonad/default.py -- CoStratum 6: Observation Traces
+"""CoTypes/Comonad/default.py -- Tests for effect types
 
-Tests for the 7 orthogonal Monad types -- validates their structure and defaults.
+Validates defaults, immutability, and serialization roundtrip for all 7 effect types.
 """
 
 from Types.Monad.default import (

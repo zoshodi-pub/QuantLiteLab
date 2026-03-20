@@ -74,9 +74,9 @@ def run_transform(
     hom: TransformHom,
     ingest: IngestOutput,
 ) -> Result[tuple[TransformOutput, TransformMeta], str]:
-    """Execute Phase 3: Transform.
+    """Execute the Transform phase.
 
-    Profunctor arrow: TransformHom x IngestOutput -> (TransformOutput, TransformMeta)
+    (TransformHom, IngestOutput) -> (TransformOutput, TransformMeta)
     """
     start = time.monotonic()
 

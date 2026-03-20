@@ -1,4 +1,4 @@
-"""CoTypes/CoIO/CoIOTransformPhase/default.py -- Phase 3 Observer"""
+"""CoTypes/CoIO/CoIOTransformPhase/default.py -- Tests for the Transform phase"""
 
 import math
 

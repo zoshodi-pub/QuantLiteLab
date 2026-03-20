@@ -1,4 +1,4 @@
-"""CoTypes/CoHom/Discovery/default.py -- Observation spec for DiscoveryHom"""
+"""CoTypes/CoHom/Discovery/default.py -- Tests for DiscoveryHom defaults"""
 
 from Types.Hom.Discovery.default import DiscoveryHom
 

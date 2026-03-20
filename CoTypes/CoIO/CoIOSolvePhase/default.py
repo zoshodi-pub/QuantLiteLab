@@ -1,7 +1,6 @@
-"""CoTypes/CoIO/CoIOSolvePhase/default.py -- Phase 4 Observer
+"""CoTypes/CoIO/CoIOSolvePhase/default.py -- Tests for the Solve phase
 
-Coalgebraic observation of the Solve executor.
-Comprehensive edge cases for risk metric computation.
+Tests for the Solve executor and edge cases for risk metric computation.
 """
 
 import math

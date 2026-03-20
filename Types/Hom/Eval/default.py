@@ -1,7 +1,6 @@
 """Types/Hom/Eval/default.py -- EvalHom
 
-Profunctor domain for Phase 5: Eval.
-Morphism input specification for validation and edge case checking.
+Input specification for the Eval phase: validation and edge case checking.
 """
 
 from pydantic import BaseModel, ConfigDict, Field

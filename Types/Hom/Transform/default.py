@@ -1,7 +1,6 @@
 """Types/Hom/Transform/default.py -- TransformHom
 
-Profunctor domain for Phase 3: Transform.
-Morphism input specification for return normalization and rolling statistics.
+Input specification for the Transform phase: return normalization and rolling statistics.
 """
 
 from pydantic import BaseModel, ConfigDict, Field

@@ -1,7 +1,6 @@
-"""Types/Dependent/default.py -- Stratum 3: Indexed / Fibered Structures (Liquid Crystal)
+"""Types/Dependent/default.py -- Parameterized types
 
-Parameterized structures indexed over Inductive types.
-Partial symmetry -- degrees of freedom are continuous but constrained.
+Bounded, validated configuration parameterized over enumerations.
 All fields have defaults. Frozen (immutable).
 """
 
@@ -13,8 +12,8 @@ from Types.Inductive.default import FillMethod
 class RiskDependent(BaseModel):
     """Risk computation parameters.
 
-    Indexed over MetricKind implicitly -- the risk-free rate and
-    trading_days parameterize Sharpe and annualization calculations.
+    The risk-free rate and trading_days parameterize Sharpe ratio
+    and annualization calculations.
     """
 
     model_config = ConfigDict(frozen=True)

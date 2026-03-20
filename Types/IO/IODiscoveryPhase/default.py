@@ -65,9 +65,9 @@ def _sniff_schema(
 def run_discovery(
     hom: DiscoveryHom,
 ) -> Result[tuple[DiscoveryOutput, DiscoveryMeta], str]:
-    """Execute Phase 1: Discovery.
+    """Execute the Discovery phase.
 
-    Profunctor arrow: DiscoveryHom -> (DiscoveryOutput, DiscoveryMeta)
+    DiscoveryHom -> (DiscoveryOutput, DiscoveryMeta)
     """
     start = time.monotonic()
 
